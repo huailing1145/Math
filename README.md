@@ -76,3 +76,5 @@ self-contained on top of Mathlib.
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+署名：后藤一里和喜多郁代

@@ -39,6 +39,7 @@ The main declarations include:
 | [`SharpKLS/General.lean`](SharpKLS/General.lean) | $L^2$ completeness, Hilbert basis, Parseval, general and smooth Poincaré inequalities |
 | [`Check.lean`](Check.lean) | Axiom audit for the main declarations |
 | [`docs/SharpKLS_M1-M8_proof_notes_zh.md`](docs/SharpKLS_M1-M8_proof_notes_zh.md) | Detailed proof notes in Chinese, organized by milestone |
+| [`docs/SharpKLS_M9_最优常数下界4.md`](docs/SharpKLS_M9_最优常数下界4.md) | Analytic proof that the universal isotropic log-concave Poincaré constant is at least 4 |
 
 ## Build
 
